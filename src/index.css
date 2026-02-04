@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-wine: #4F1541;
+  --color-brand-offwhite: #F4F2E6;
+  --color-brand-sage: #B9B7A0;
+  
+  --font-title: "Berdinate", "serif";
+  --font-body: "Absara Sans", "sans-serif";
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-offwhite);
+    color: #1a1a1a;
+    font-family: var(--font-body);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-title);
+    color: var(--color-brand-wine);
+  }
+}
+
+.bg-pattern {
+  background-image: url('/pattern.png'); /* To be used sparingly as requested */
+  background-repeat: repeat;
+}
+
+.watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50%;
+  height: 50%;
+  background-image: url('/symbol.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.04;
+  z-index: 0;
+  pointer-events: none;
+}
